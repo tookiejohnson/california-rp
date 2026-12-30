@@ -189,9 +189,9 @@ public AdminDataLoading(playerid)
 
     Iter_Add(g_Admin, playerid);
 
-    static const fmt_str[] = "[A-LOGIN] {068700}%s {09B000}авторизовался в админ-систему (IP: {068700}%s{09B000}).";
-    new string[sizeof(fmt_str) + (-2 + MAX_PLAYER_NAME) + (-2 + MAX_IP_SIZE)];
-    format(string, sizeof(string), fmt_str, g_AdminData[playerid][E_ADMIN_NAME], g_AdminData[playerid][E_ADMIN_LOGIN_IP]);
+    static const fmt_str[] = "[A-LOGIN] {068700}%s[%d] {09B000}авторизовался в админ-систему (IP: {068700}%s{09B000}).";
+    new string[sizeof(fmt_str) + (-2 + MAX_PLAYER_NAME) + (-2 + MAX_PLAYERID_LEN) + (-2 + MAX_IP_SIZE)];
+    format(string, sizeof(string), fmt_str, g_AdminData[playerid][E_ADMIN_NAME], playerid, g_AdminData[playerid][E_ADMIN_LOGIN_IP]);
     SendClientMessageToAdmin(COLOR_GREEN, string);
     return 1;
 }
