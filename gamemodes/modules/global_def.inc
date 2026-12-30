@@ -15,6 +15,7 @@
 #define MAX_DATE_LEN (10)
 #define MAX_TIME_LEN (8)
 #define MAX_PLAYERID_LEN (3)
+#define MAX_LOGIN_ATTEMPTS (3)
 
 #define MAX_PLAYER_NAME_SIZE (MAX_PLAYER_NAME + EOS_LEN)
 #define MAX_PASSWORD_SIZE (MAX_PASSWORD_LEN + EOS_LEN)
@@ -39,8 +40,6 @@
 
 #define REG_SKINS_COUNT (5)
 
-#define MAX_LOGIN_ATTEMPTS (3)
-
 /*
     VARIABLES
 */
@@ -58,12 +57,10 @@ new g_WomenSkins[3][REG_SKINS_COUNT] = {
     {141, 169, 193, 20001, 20002}, // MONGOLOID_RACE
     {9, 12, 190, 215, 298} // NEGROID_RACE
 };
-
 new PreparedStatement:g_StmtCheckAccount;
 new PreparedStatement:g_StmtUpdateLogin;
 new PreparedStatement:g_StmtDataLoading;
 new PreparedStatement:g_StmtInsertAccount;
-
 new PreparedStatement:g_StmtCheckAdminRights;
 new PreparedStatement:g_StmtUpdateAdminLogin;
 new PreparedStatement:g_StmtAdminDataLoading;
