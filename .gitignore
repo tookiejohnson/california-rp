@@ -1,0 +1,5 @@
+.vscode/
+logs/
+
+log.txt
+omp_minidump.dmp
