@@ -46,13 +46,15 @@ public OnGameModeInit()
 public OnGameModeExit()
 {
 	mysql_stmt_close(g_StmtCheckAccount);
-	mysql_stmt_close(g_StmtDataLoading);
 	mysql_stmt_close(g_StmtUpdateLogin);
+	mysql_stmt_close(g_StmtDataLoading);
+	mysql_stmt_close(g_StmtInsertAccount);
+
+	mysql_stmt_close(g_StmtCheckAdminRights);
 	mysql_stmt_close(g_StmtUpdateAdminLogin);
 	mysql_stmt_close(g_StmtAdminDataLoading);
-	mysql_stmt_close(g_StmtCheckAdminRights);
-	mysql_stmt_close(g_StmtInsertAccount);
 	mysql_stmt_close(g_StmtInsertAdmin);
+	
 	mysql_close(g_DBHandle);
 	return 1;
 }
