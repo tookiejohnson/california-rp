@@ -29,7 +29,7 @@ public OnGameModeInit()
 		`sex`, `race`, `skin`, `admin_level` FROM `accounts` WHERE `account_id` = ?");
 	g_StmtInsertAccount = mysql_prepare(g_DBHandle, "INSERT INTO `accounts` (name, hash, email, reg_ip, reg_date, \
 		reg_time, login_ip, login_date, login_time, sex, race, skin) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
-
+		
 	g_StmtCheckAdminRights = mysql_prepare(g_DBHandle, "SELECT `hash` FROM `admins` WHERE `account_id` = ?");
 	g_StmtUpdateAdminLogin = mysql_prepare(g_DBHandle, "UPDATE `admins` SET `login_ip` = ?, `login_date` = ?, \
 	`login_time` = ? WHERE `account_id` = ?");
