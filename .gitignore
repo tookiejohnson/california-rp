@@ -1,5 +1,6 @@
 .vscode/
 logs/
+gamemodes/main.amx
 
 log.txt
 omp_minidump.dmp
