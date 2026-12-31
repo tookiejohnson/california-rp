@@ -20,24 +20,24 @@
 6. Run `omp-server.exe`.
 7. Enjoy the game by connecting to `localhost:7777`.
 
-## Как запустить сервер
+## РљР°Рє Р·Р°РїСѓСЃС‚РёС‚СЊ СЃРµСЂРІРµСЂ
 
-**Требования:**
+**РўСЂРµР±РѕРІР°РЅРёСЏ:**
 - `MySQL 8.4 TLS`
 
 ### Windows
 
-1. Импортировать `server.sql` в базу данных.
-2. Установить [лаунчер open.mp](https://github.com/openmultiplayer/launcher/releases/download/v1.8.0/omp-launcher-setup.exe)
-3. Скачать `.zip` архив сервера и распаковать в удобном для вас месте.
+1. РРјРїРѕСЂС‚РёСЂРѕРІР°С‚СЊ `server.sql` РІ Р±Р°Р·Сѓ РґР°РЅРЅС‹С….
+2. РЈСЃС‚Р°РЅРѕРІРёС‚СЊ [Р»Р°СѓРЅС‡РµСЂ open.mp](https://github.com/openmultiplayer/launcher/releases/download/v1.8.0/omp-launcher-setup.exe)
+3. РЎРєР°С‡Р°С‚СЊ `.zip` Р°СЂС…РёРІ СЃРµСЂРІРµСЂР° Рё СЂР°СЃРїР°РєРѕРІР°С‚СЊ РІ СѓРґРѕР±РЅРѕРј РґР»СЏ РІР°СЃ РјРµСЃС‚Рµ.
 
-    [Скачать архив](https://github.com/tookiejohnson/california-rp/archive/refs/heads/dev.zip)
+    [РЎРєР°С‡Р°С‚СЊ Р°СЂС…РёРІ](https://github.com/tookiejohnson/california-rp/archive/refs/heads/dev.zip)
 
-4. Скомпилировать `main.pwn`.
-5. Добавить в ваше окружение переменные, содержащие данные о вашей базе данных:
+4. РЎРєРѕРјРїРёР»РёСЂРѕРІР°С‚СЊ `main.pwn`.
+5. Р”РѕР±Р°РІРёС‚СЊ РІ РІР°С€Рµ РѕРєСЂСѓР¶РµРЅРёРµ РїРµСЂРµРјРµРЅРЅС‹Рµ, СЃРѕРґРµСЂР¶Р°С‰РёРµ РґР°РЅРЅС‹Рµ Рѕ РІР°С€РµР№ Р±Р°Р·Рµ РґР°РЅРЅС‹С…:
     - `DB_HOST`
     - `DB_USER`
     - `DB_PASSWORD`
     - `DB_DATABASE`
-6. Запустить `omp-server.exe`.
-7. Можете наслаждаться игрой по следующему IP: `localhost:7777`.
+6. Р—Р°РїСѓСЃС‚РёС‚СЊ `omp-server.exe`.
+7. РњРѕР¶РµС‚Рµ РЅР°СЃР»Р°Р¶РґР°С‚СЊСЃСЏ РёРіСЂРѕР№ РїРѕ СЃР»РµРґСѓСЋС‰РµРјСѓ IP: `localhost:7777`.
