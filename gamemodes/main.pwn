@@ -330,6 +330,11 @@ public OnPlayerWeaponShot(playerid, WEAPON:weaponid, BULLET_HIT_TYPE:hittype, hi
 
 public OnPlayerClickMap(playerid, Float:fX, Float:fY, Float:fZ)
 {
+	if (!g_PlayerData[playerid][E_PLAYER_ADMIN_LEVEL])
+	{
+		return 1;
+	}
+
 	new Float:posZ;
 
 	if (MapAndreas_FindZ_For2DCoord(fX, fY, posZ))
