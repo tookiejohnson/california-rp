@@ -27,7 +27,7 @@ DialogResponse:OfferLogin(playerid, response, listitem, inputtext[])
             return 1;
         }
         
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Вы ввели неверный пароль от аккаунта. У вас осталось попыток: {FF0000}%d{FFFFFF}.",
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Вы ввели неверный пароль от аккаунта. У вас осталось попыток: {FF0000}%d{A8A8A8}.",
         MAX_LOGIN_ATTEMPTS - loginAttempts);
         Dialog_Show(playerid, Dialog:OfferLogin);
         return 1;
@@ -76,7 +76,7 @@ DialogResponse:OfferReg(playerid, response, listitem, inputtext[])
 
     if (strlen(inputtext) < MIN_PASSWORD_LEN || strlen(inputtext) > MAX_PASSWORD_LEN)
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Пароль должен быть не меньше %d символов и не больше %d.",
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Пароль должен быть не меньше {FF0000}%d{A8A8A8} символов и не больше {FF0000}%d{A8A8A8}.",
             MIN_PASSWORD_LEN, MAX_PASSWORD_LEN);
         Dialog_Show(playerid, Dialog:OfferReg);
         return 1;
@@ -84,7 +84,7 @@ DialogResponse:OfferReg(playerid, response, listitem, inputtext[])
     
     if (!Regex_Check(inputtext, g_RegexPassword))
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Пароль может состоять из любых символов кроме кириллицы, пробелов и эмодзи.");
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Пароль может состоять из любых символов кроме кириллицы, пробелов и эмодзи.");
         Dialog_Show(playerid, Dialog:OfferReg);
         return 1;
     }
@@ -110,7 +110,7 @@ DialogResponse:ConfirmPassword(playerid, response, listitem, inputtext[])
 
     if (strcmp(inputtext, g_PlayerData[playerid][E_PLAYER_PASSWORD]))
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Пароли не совпадают. Попробуйте ещё раз.");
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Пароли не совпадают. Попробуйте ещё раз.");
         Dialog_Show(playerid, Dialog:ConfirmPassword);
         return 1;
     }
@@ -136,15 +136,15 @@ DialogResponse:EnterEmail(playerid, response, listitem, inputtext[])
 
     if (strlen(inputtext) < MIN_EMAIL_LEN || strlen(inputtext) > MAX_EMAIL_LEN)
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Электронная почта должна быть не меньше %d символов и не больше %d.",
-            MIN_EMAIL_LEN, MAX_EMAIL_LEN);
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Электронная почта должна быть \
+            не меньше {FF0000}%d{A8A8A8} символов и не больше {FF0000}%d{A8A8A8}.", MIN_EMAIL_LEN, MAX_EMAIL_LEN);
         Dialog_Show(playerid, Dialog:EnterEmail);
         return 1;
     }
 
     if (!Regex_Check(inputtext, g_RegexEmail))
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Электронная почта должна быть вида {8477B7}a@b.c{FFFFFF}.");
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Электронная почта должна быть вида {FF0000}a@b.c{A8A8A8}.");
         Dialog_Show(playerid, Dialog:EnterEmail);
         return 1;
     }
@@ -236,7 +236,7 @@ DialogResponse:OfferAdminLogin(playerid, response, listitem, inputtext[])
             return 1;
         }
 
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Вы ввели неверный пароль. У вас осталось попыток: {FF0000}%d{FFFFFF}.",
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Вы ввели неверный пароль. У вас осталось попыток: {FF0000}%d{A8A8A8}.",
             MAX_LOGIN_ATTEMPTS - loginAttempts);
         Dialog_Show(playerid, Dialog:OfferAdminLogin);
         return 1;
@@ -281,7 +281,7 @@ DialogResponse:OfferAdminReg(playerid, response, listitem, inputtext[])
 
     if (strlen(inputtext) < MIN_PASSWORD_LEN || strlen(inputtext) > MAX_PASSWORD_LEN)
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Пароль должен быть не меньше %d символов и не больше %d.",
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Пароль должен быть не меньше {FF0000}%d{A8A8A8} символов и не больше {FF0000}%d{A8A8A8}.",
             MIN_PASSWORD_LEN, MAX_PASSWORD_LEN);
         Dialog_Show(playerid, Dialog:OfferAdminReg);
         return 1;
@@ -289,7 +289,7 @@ DialogResponse:OfferAdminReg(playerid, response, listitem, inputtext[])
     
     if (!Regex_Check(inputtext, g_RegexPassword))
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Пароль может состоять из любых символов кроме кириллицы, пробелов и эмодзи.");
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Пароль может состоять из любых символов кроме кириллицы, пробелов и эмодзи.");
         Dialog_Show(playerid, Dialog:OfferAdminReg);
         return 1;
     }
@@ -315,7 +315,7 @@ DialogResponse:ConfirmAdminPassword(playerid, response, listitem, inputtext[])
 
     if (strcmp(inputtext, g_AdminData[playerid][E_ADMIN_PASSWORD]))
     {
-        SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Пароли не совпадают. Попробуйте ещё раз.");
+        SendClientMessage(playerid, COLOR_RED, "* {A8A8A8}Пароли не совпадают. Попробуйте ещё раз.");
         Dialog_Show(playerid, Dialog:ConfirmAdminPassword);
         return 1;
     }
