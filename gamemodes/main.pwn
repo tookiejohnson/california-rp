@@ -10,6 +10,7 @@
 #include "modules/global_def.inc"
 #include "modules/dialogs.inc"
 #include "modules/functions.inc"
+#include "modules/commands.inc"
 
 main() {}
 
@@ -416,24 +417,5 @@ public OnVehicleDamageStatusUpdate(vehicleid, playerid)
 
 public OnUnoccupiedVehicleUpdate(vehicleid, playerid, passenger_seat, Float:new_x, Float:new_y, Float:new_z, Float:vel_x, Float:vel_y, Float:vel_z)
 {
-	return 1;
-}
-
-CMD:grant(playerid, params[])
-{
-	new adminLevel;
-
-	if (sscanf(params, "d", adminLevel))
-	{
-		SendClientMessage(playerid, COLOR_RED, "* {FFFFFF}Используйте: /grant [уровень админ-прав].");
-		return 1;
-	}
-
-	new PreparedStatement:st = mysql_prepare(g_DBHandle, "UPDATE `accounts` SET `admin_level` = ? WHERE `account_id` = ?");
-	mysql_stmt_set_int(st, 1, adminLevel);
-	mysql_stmt_set_int(st, 2, g_PlayerData[playerid][E_PLAYER_ACCOUNT_ID]);
-	mysql_stmt_execute(st);
-	mysql_stmt_close(st);
-	Dialog_Show(playerid, Dialog:OfferAdminReg);
 	return 1;
 }
